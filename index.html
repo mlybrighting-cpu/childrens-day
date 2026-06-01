@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>六一儿童节快乐 🎈</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #FFE5B4 0%, #FFDAB9 25%, #FFC0CB 50%, #E6E6FA 75%, #B0E0E6 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            overflow: hidden;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 50px 40px;
+            max-width: 450px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15), 0 0 0 8px rgba(255,255,255,0.3);
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .balloons {
+            font-size: 60px;
+            margin-bottom: 20px;
+            animation: bounce 1s ease infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        
+        h1 {
+            color: #FF6B6B;
+            font-size: 36px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            color: #888;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+        
+        .message {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #FFF5F5 0%, #F0F8FF 100%);
+            border-radius: 15px;
+            border-left: 4px solid #FF6B6B;
+        }
+        
+        .decorations {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .decorations span {
+            font-size: 30px;
+            animation: wiggle 2s ease-in-out infinite;
+        }
+        
+        .decorations span:nth-child(2) { animation-delay: 0.3s; }
+        .decorations span:nth-child(3) { animation-delay: 0.6s; }
+        .decorations span:nth-child(4) { animation-delay: 0.9s; }
+        .decorations span:nth-child(5) { animation-delay: 1.2s; }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        
+        .footer {
+            margin-top: 25px;
+            color: #999;
+            font-size: 14px;
+        }
+        
+        /* Floating elements background */
+        .floating {
+            position: fixed;
+            font-size: 30px;
+            opacity: 0.6;
+            animation: drift 15s linear infinite;
+            pointer-events: none;
+        }
+        
+        @keyframes drift {
+            from { transform: translateY(100vh) rotate(0deg); }
+            to { transform: translateY(-100px) rotate(360deg); }
+        }
+        
+        .floating:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .floating:nth-child(2) { left: 30%; animation-delay: 3s; }
+        .floating:nth-child(3) { left: 50%; animation-delay: 6s; }
+        .floating:nth-child(4) { left: 70%; animation-delay: 9s; }
+        .floating:nth-child(5) { left: 90%; animation-delay: 12s; }
+    </style>
+</head>
+<body>
+    <!-- Floating background elements -->
+    <div class="floating">🎈</div>
+    <div class="floating">🎁</div>
+    <div class="floating">🌈</div>
+    <div class="floating">⭐</div>
+    <div class="floating">🎉</div>
+    
+    <div class="card">
+        <div class="balloons">🎈🎈🎈</div>
+        <h1>六一儿童节快乐</h1>
+        <div class="subtitle">Happy Children's Day</div>
+        
+        <div class="message">
+            愿你永远保持一颗童心<br>
+            笑容像阳光一样灿烂<br>
+            梦想像彩虹一样绚丽<br>
+            每一天都充满快乐与惊喜！
+        </div>
+        
+        <div class="decorations">
+            <span>🎁</span>
+            <span>🌈</span>
+            <span>🎉</span>
+            <span>⭐</span>
+            <span>🍭</span>
+        </div>
+        
+        <div class="footer">
+            2026年6月1日 · 愿你永远年轻
+        </div>
+    </div>
+</body>
+</html>
